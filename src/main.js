@@ -1,24 +1,36 @@
 import './style.css'
 
 document.querySelector('#app').innerHTML = `
+  <section class="loading-screen" id="loadingScreen">
+    <div class="terminal">
+      <p>> Initializing Satya.Report...</p>
+      <p>> Connecting to candidate dataset...</p>
+      <p>> Loading skills: SQL, Python, Power BI...</p>
+      <p>> Loading projects...</p>
+      <p>> Generating recruiter report...</p>
+      <h2>Analysis Complete ✓</h2>
+    </div>
+  </section>
+
+  <main class="portfolio hidden" id="portfolio">  
   <header class="hero">
     <nav>
-      <h2>Satya.Data</h2>
+      <h2>Satya.Report</h2>
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
     <section class="hero-content">
       <div>
-        <p class="tag">Analyzing dataset: Satya Pulivarthi </p>
-        <h1> Hello Recruiters👋, I'm Satya Pulivarthi</h1>
+        <p class="tag">Analyzing dataset:  </p>
+        <h1> Satya Pulivarthi</h1>
         <h2> Data Analyst</h2>
         <p>I turn raw data into clear insights, dashboards, and business decisions.</p>
         <button onclick="scrollToProjects()">View My Analysis</button>
       </div>
             <div class="avatar-card">
                 <div class="avatar">👩‍💻</div>
-                <p class="speech">Let's explore my data story!</p>
+                <p class="speech">Hi recruiter👋, I’m Satya. Let me present my data story.</p>
             </div>
         </section>
     </header> 
@@ -87,4 +99,9 @@ document.querySelector('#app').innerHTML = `
         <p>Want someone who can make data simple and useful?</p>
         <a href="mailto:your-email@example.com">Email Me</a>
     </section>
+  </main>
 `
+setTimeout(() => {
+  document.getElementById('loadingScreen').classList.add('hidden')
+  document.getElementById('portfolio').classList.remove('hidden')
+}, 4000)
