@@ -2,13 +2,10 @@ const terminalLines = [
   "> Booting Satya.Report v1.0...",
   "> Connecting to candidate dataset...",
   "✓ Data Storytelling Profile Loaded",
-  "✓ Enterprise Sales SQL Warehouse Loaded",
-  "✓ Customer & Product Analytics Loaded",
-  "✓ Amazon People Analytics Loaded",
-  "✓ Tableau, Power BI, SQL, Python Loaded",
+  "✓ Case Studies Loaded",
+  "✓ Technical Stack Loaded",
   "> Generating Executive Summary...",
-  "Executive Summary Generated.",
-  "Welcome, Recruiter."
+  "Executive Summary Generated."
 ]
 const lineDelay = 650
 export function startAnimation() {
