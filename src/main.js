@@ -39,7 +39,7 @@ document.querySelector('#app').innerHTML = `
           <p class="tag">Candidate Intelligence Report</p>
 
           <h1>
-            Hi Recruiter,<br>
+            Hi,<br>
             I’m <span>Satya.</span>
           </h1>
 
@@ -60,12 +60,12 @@ document.querySelector('#app').innerHTML = `
           <div class="avatar">👩‍💻</div>
 
           <p class="speech">
-            Hi, I’m Satya. Every dataset has a story — let me show you mine.
+            Every dataset has a story — let me show you mine.
           </p>
 
           <div class="mini-metrics">
             <div>
-              <strong>3</strong>
+              <strong>5</strong>
               <span>Case Studies</span>
             </div>
             <div>

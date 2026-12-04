@@ -5,16 +5,15 @@ export function CaseStudyCard({
   tools,
   image,
   link,
-  linkText
+  linkText,
+  projectMark
 }) {
   return `
     <article class="case-study-card">
       <div class="case-study-image-wrapper">
-        <img
-          src="${image}"
-          alt="${title}"
-          class="case-study-image"
-        />
+        ${image
+          ? `<img src="${image}" alt="${title}" class="case-study-image" />`
+          : `<div class="project-placeholder" aria-label="${title}">${projectMark || "DATA"}</div>`}
       </div>
 
       <div class="case-study-content">
