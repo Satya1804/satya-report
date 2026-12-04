@@ -17,7 +17,7 @@ export const caseStudies = [
     description:
       "Designed a SQL data warehouse to consolidate sales data and support reporting, analysis, and business decision-making.",
     tools: ["SQL", "Data Modeling", "ETL", "Data Warehouse"],
-    image: "/images/sql-project.png",
+    projectMark: "LAKEHOUSE",
     link: "https://github.com/Satya1804/enterprise-sales-sql-data-warehouse-project",
     linkText: "View Case Study"
   },
@@ -50,7 +50,7 @@ export const caseStudies = [
     description:
       "Analyzed customer behavior, product performance, revenue trends, and KPIs to uncover actionable business opportunities.",
     tools: ["Power BI", "Excel", "SQL", "KPIs"],
-    image: "/images/customer-project.png",
+    projectMark: "ANALYTICS",
     link: "#",
     linkText: "View Case Study"
   }
