@@ -180,7 +180,7 @@ nav {
 
   padding: 10px 8%;
 
-  background: --color-bg-soft;
+  background:rgba(7, 3, 11, 0.95);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
 
@@ -290,6 +290,7 @@ nav h2{
   color: var(--color-muted);
 }
 .section {
+  scroll-margin-top: 95px;
   padding: 100px 80px;
   border-top: 1px solid var(--glass-border);
 }
