@@ -52,7 +52,12 @@ document.querySelector('#app').innerHTML = `
 
           <div class="hero-buttons">
             <a href="#case-studies" class="primary-btn">View Case Studies</a>
-            <a href="/public/SATYA PULIVARTHI_Resume.pdf" class="secondary-btn"> View Resume</a>
+            <a href="/SATYA_PULIVARTHI_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="secondary-btn"
+            >
+           View Resume</a>
           </div>
         </div>
 
